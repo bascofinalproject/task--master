@@ -1,0 +1,117 @@
+/* Center the entire app on the screen */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  background-color: #f0f2f5; /* soft background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* App Container */
+.app-container {
+  width: 400px;
+  padding: 30px;
+  background-color: #ffffff; /* clean white card */
+  border-radius: 20px;
+  color: #333;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* App Title */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #1f3c88;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #1f3c88;
+  box-shadow: 0 0 8px rgba(31,60,136,0.3);
+}
+
+.input-group button {
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: none;
+  background-color: #1f3c88;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.input-group button:hover {
+  background-color: #3f5cbf;
+  transform: scale(1.05);
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #e3e8f0;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: translateX(3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Delete Button */
+.delete-btn {
+  background-color: #ff4d4d;
+  border: none;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #e60000;
+  transform: scale(1.05);
+}
+
+/* Task Counter */
+p {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #1f3c88;
+}
